@@ -4,7 +4,7 @@
 
 Every entry was checked against its official repo, site, or announcement on **2026-10-11**. Inclusion requires an official statement (repo README, author post, launch announcement) that the work was AI/vibe-built; entries that could not be verified carry an honest `verified: false` flag in the machine-readable catalog ([`data/vibe-work.json`](data/vibe-work.json)). Descriptions are our own words, never copied from sources.
 
-**60 projects** across **8 categories** · 57 verified · 21 open-source.
+**64 projects** across **8 categories** · 61 verified · 21 open-source.
 
 ## Contents
 
@@ -61,6 +61,7 @@ Playable games whose code was written mostly by AI agents, from viral experiment
 |---|---|---|---|
 | [A Game About Capybaras Delivering Food](https://capybara-vibejam26.leocoout.dev) | Cozy multiplayer open world: capybaras deliver food orders around a city by scooter. | Unknown | Vibe Jam 2026 winner (vibe-coding game jam); built with Claude Code |
 | [Bash Fighter](https://bashfighter.com/) | Smash-style platform fighter: up to 20 players and bots knock each other off one arena. | Unknown | Third-party list claims AI-built end to end ⚠ *claim unverified* |
+| [BRIDGE STRESS TEST](https://antgames.ai/play/bridge-stress-test/) | Free railway bridge-building physics simulation in the browser: 60 levels, live compression/tension stress colours, slow-motion break replays, sandbox and level editor. | Proprietary | Built with Claude Code; AI development disclosed on official dev.to/antgamesai release post |
 | [Fair Hearts](https://github.com/ibrahimali111/fair-hearts) | Mathematically fair Hearts card game with zero-bias bots; 3 AI difficulty tiers; installable PWA. | MIT | README carries the author's own 'Vibe Coded' badge; playable as a PWA |
 | [Fanto's Mega-Mart](https://fantos-megamart.vercel.app/) | Multiplayer shopping race through a haunted grocery store at rocket speed, with ghost replays. | Unknown | Vibe Jam 2026 2nd place (vibe-coding game jam); built with Codex |
 | [fly.pieter.com](https://fly.pieter.com) | Free-to-play multiplayer browser flight sim with dogfights; hit $1M ARR 17 days after launch. | Proprietary | Site footer: 100% made with AI |
@@ -74,12 +75,15 @@ Playable games whose code was written mostly by AI agents, from viral experiment
 | [Null Range](https://nullrange.com/) | Multiplayer first-person space dogfights with sonar, boost and lasers. | Unknown | Vibe Jam 2026 Best Art Direction; built with Cursor |
 | [One Step Late](https://arkai.win) | Daily logic puzzle where your shadow repeats your previous move and walks into holes you avoid. | Unknown | Third-party list claims autonomous-AI built ⚠ *claim unverified* |
 | [Quasar Saz](https://github.com/cleak/quasar-saz) | Six-stage Godot action game with a boss fight designed from a dog's random keystrokes. | MIT | README: vibe-coded by a dog's keystrokes via Claude Code |
+| [SCARECROW SMASHER](https://antgames.ai/play/scarecrow-smasher/) | Free iron-ball arena brawler in the browser: you only move while a swinging iron ball smashes 8 waves and the Scarecrow King, with 26+ cards and 10 nights. | Proprietary | Built with Claude Code; AI development disclosed on official dev.to/antgamesai release post |
+| [STAR AGAINST THE DARK](https://antgames.ai/play/star-against-the-dark/) | Free space survivor roguelite in the browser where orbiting worlds are your weapons across 5 epochs, 5 multi-phase bosses, 6 playable stars, and daily/endless runs. | Proprietary | Built with Claude Code; AI development disclosed on official dev.to/antgamesai release post |
 | [The Fifth Flame](https://github.com/tim39/game) | Classic high-fantasy JRPG in the browser: TypeScript + Phaser 4, turn-order-timeline battles. | Unknown | CLAUDE.md: owner directs, Claude writes nearly all code |
 | [The Great Taxi Assignment](https://great-taxi-assignment.netlify.app/) | GTA-style 3D taxi game: ferry passengers across a city before time runs out. | Unknown | Vibe Jam 2025 winner; built with Cursor, Claude 3.7 |
 | [Three.js Quake](https://github.com/mrdoob/three-quake) | Quake's shareware episode ported to Three.js by the Three.js creator; playable in the browser. | GPL-2.0 | README credits: 'Three.js port by @mrdoob with @claude' |
 | [Tiny Skies](https://tinyskies.vercel.app/) | Cozy multiplayer exploration of a tiny world by biplane, magic carpet or boat. | Unknown | Vibe Jam 2026 Most Polished; built with Cursor |
 | [TradeMasterOnline](https://github.com/0xWelt/TradeMasterOnline) | Multi-agent trading simulation game with realistic mechanics and agent-based research tools. | Apache-2.0 | Author's own list: 'built almost entirely using Vibe Coding and Kimi K2' |
 | [Vector Tango](https://www.vector-tango.com) | 3D air traffic control sim: guide planes through busy airspace. | Unknown | Vibe Jam 2025 3rd place (vibe-coding game jam) |
+| [WARSHIP WORKSHOP](https://antgames.ai/play/warship-workshop/#play) | Free 3D spaceship builder and space auto-battler with 289 parts, 30 hulls, and a 1,000-rank online ladder; no sign-up, no pay-to-win, plays in the browser. | Proprietary | Built with Claude Code; AI development disclosed on official dev.to/antgamesai release post |
 | [web-quaker](https://github.com/JWally/web-quaker) | Serverless Quake 3 Arena in the browser: WASM build, WebRTC peer-to-peer multiplayer via 4-letter codes. | Unknown | Show HN: 'lets be honest, Claude compiled Quake 3 to WASM' |
 | [WenWare](https://wen-ware.com) | Time-travel GeoGuessr: explore 360-degree historical scenes and guess the place and year. | Unknown | Vibe Jam 2026 3rd place + Most Played; built with Codex |
 | [World of ClaudeCraft](https://github.com/levy-street/world-of-claudecraft) | Open-source browser micro-MMO: 9 classes, quests, dungeons, PvP; self-hostable, with an RL env. | MIT | Vibe-coded in a weekend |
