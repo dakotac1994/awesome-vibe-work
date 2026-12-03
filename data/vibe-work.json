@@ -658,5 +658,49 @@
     "verified": true,
     "verified_on": "2026-10-11",
     "vibe_note": "Author: built entirely through vibe coding"
+  },
+  {
+    "name": "WARSHIP WORKSHOP",
+    "description": "Free 3D spaceship builder and space auto-battler with 289 parts, 30 hulls, and a 1,000-rank online ladder; no sign-up, no pay-to-win, plays in the browser.",
+    "category": "games",
+    "homepage": "https://antgames.ai/play/warship-workshop/#play",
+    "repo": null,
+    "license": "Proprietary",
+    "verified": true,
+    "verified_on": "2026-12-03",
+    "vibe_note": "Built with Claude Code; AI development disclosed on official dev.to/antgamesai release post"
+  },
+  {
+    "name": "BRIDGE STRESS TEST",
+    "description": "Free railway bridge-building physics simulation in the browser: 60 levels, live compression/tension stress colours, slow-motion break replays, sandbox and level editor.",
+    "category": "games",
+    "homepage": "https://antgames.ai/play/bridge-stress-test/",
+    "repo": null,
+    "license": "Proprietary",
+    "verified": true,
+    "verified_on": "2026-12-03",
+    "vibe_note": "Built with Claude Code; AI development disclosed on official dev.to/antgamesai release post"
+  },
+  {
+    "name": "SCARECROW SMASHER",
+    "description": "Free iron-ball arena brawler in the browser: you only move while a swinging iron ball smashes 8 waves and the Scarecrow King, with 26+ cards and 10 nights.",
+    "category": "games",
+    "homepage": "https://antgames.ai/play/scarecrow-smasher/",
+    "repo": null,
+    "license": "Proprietary",
+    "verified": true,
+    "verified_on": "2026-12-03",
+    "vibe_note": "Built with Claude Code; AI development disclosed on official dev.to/antgamesai release post"
+  },
+  {
+    "name": "STAR AGAINST THE DARK",
+    "description": "Free space survivor roguelite in the browser where orbiting worlds are your weapons across 5 epochs, 5 multi-phase bosses, 6 playable stars, and daily/endless runs.",
+    "category": "games",
+    "homepage": "https://antgames.ai/play/star-against-the-dark/",
+    "repo": null,
+    "license": "Proprietary",
+    "verified": true,
+    "verified_on": "2026-12-03",
+    "vibe_note": "Built with Claude Code; AI development disclosed on official dev.to/antgamesai release post"
   }
 ]
